@@ -1,0 +1,6 @@
+//profile-title: base64:2YfZhduM2LTZhyDZgdi52KfZhCDwn5iO8J+YjvCfmI4gaGFtZWRwNzE=
+//profile-update-interval: 1
+//subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1887212999
+
+hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@fr3.umarketvpn.pro:443?alpn=h3&fp=firefox&sni=fr3.umarketvpn.pro#hamedvpns%3A%3A%F0%9F%87%AB%F0%9F%87%B7
+hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@82.24.142.18:443?sni=fr3.umarketvpn.pro&fp=firefox&alpn=h3#hamedvpns%3A%3A%F0%9F%87%AB%F0%9F%87%B7

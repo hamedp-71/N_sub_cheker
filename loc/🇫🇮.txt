@@ -1,0 +1,18 @@
+//profile-title: base64:2YfZhduM2LTZhyDZgdi52KfZhCDwn5iO8J+YjvCfmI4gaGFtZWRwNzE=
+//profile-update-interval: 1
+//subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1887212999
+
+hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@144.31.153.216:443?sni=fi2.nihaoschool.space&fp=firefox#hamedvpns%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@144.31.153.216:443?sni=fi2.nihaoschool.space&fp=firefox&alpn=h3#hamedvpns%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@144.31.153.236:443?sni=fi1.nihaoschool.space&fp=firefox#hamedvpns%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@fi2.nihaoschool.space:443?alpn=h3&fp=chrome&sni=fi2.nihaoschool.space#hamedvpns%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@144.31.153.236:443?sni=fi1.nihaoschool.space&fp=firefox&alpn=h3#hamedvpns%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@144.31.52.178:443/?sni=fi3.nihaoschool.space#hamedvpns%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@144.31.52.178:443?sni=fi3.nihaoschool.space&fp=firefox&alpn=h3#hamedvpns%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+hysteria2://e91a08fa-f796-45e9-a55d-a9c814ccb556@138.124.8.54:443/?sni=fenko.roytg.com#hamedvpns%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@fi3.nihaoschool.space:443?alpn=h3&fp=chrome&sni=fi3.nihaoschool.space#hamedvpns%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@fi2.nihaoschool.space:443?sni=fi2.nihaoschool.space&hop_interval=10#hamedvpns%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+hysteria2://e91a08fa-f796-45e9-a55d-a9c814ccb556@138.124.8.54:443?sni=fenko.roytg.com&fp=randomized&alpn=h3#hamedvpns%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+hysteria2://e91a08fa-f796-45e9-a55d-a9c814ccb556@fenko.roytg.com:443?alpn=h3&fp=randomized&sni=fenko.roytg.com#hamedvpns%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+hysteria2://e91a08fa-f796-45e9-a55d-a9c814ccb556@fenko.roytg.com:443?sni=fenko.roytg.com&hop_interval=10#hamedvpns%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@fi3.nihaoschool.space:443?sni=fi3.nihaoschool.space&fp=chrome#hamedvpns%3A%3A%F0%9F%87%AB%F0%9F%87%AE

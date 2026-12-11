@@ -2,6 +2,6 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1887212999
 
-trojan://Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF@46.203.233.127:8446?security=tls&alpn=http%2F1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=filesf1c9.static.tv-av.fun#hamedvpns%3A%3A%F0%9F%87%A9%F0%9F%87%AA
-trojan://Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF@46.203.233.127:8446?security=tls&alpn=http%2F1.1&insecure=0&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=filesf1c9.static.tv-av.fun#hamedvpns%3A%3A%F0%9F%87%A9%F0%9F%87%AA
-trojan://9ec9f3de-cb43-418e-9377-22e5e404c784@hkff.fzvip1.com:27110/?type=tcp&security=tls&sni=www.biliimg.com&allowInsecure=1#hamedvpns%3A%3A%F0%9F%87%AD%F0%9F%87%B0
+trojan://UX82473651@185.14.47.138:443?security=tls&sni=peaceful-lamprey.otter826.click#hamedvpns%3A%3A%F0%9F%87%AD%F0%9F%87%B0
+trojan://UX82473651@91.199.84.180:443?security=tls&sni=still-goose.otter826.click#hamedvpns%3A%3A%F0%9F%87%AD%F0%9F%87%B0
+trojan://aa2a99aedbb0487a@203.74.127.194:20005?security=tls&sni=it194.pacemakere.com#hamedvpns%3A%3A%F0%9F%87%B9%F0%9F%87%BC
