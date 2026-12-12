@@ -1,6 +1,0 @@
-//profile-title: base64:2YfZhduM2LTZhyDZgdi52KfZhCDwn5iO8J+YjvCfmI4gaGFtZWRwNzE=
-//profile-update-interval: 1
-//subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1887212999
-
-hysteria2://75bbb4e6-5dae-4c97-afd2-a2d8681b380a@evn1.xnodestream.com:443?alpn=h3&sni=evn1.xnodestream.com#hamedvpns%3A%3A%F0%9F%87%A6%F0%9F%87%B2
-hysteria2://75bbb4e6-5dae-4c97-afd2-a2d8681b380a@91.198.109.130:443?sni=evn1.xnodestream.com&alpn=h3#hamedvpns%3A%3A%F0%9F%87%A6%F0%9F%87%B2
