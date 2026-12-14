@@ -2,4 +2,22 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1887212999
 
+hysteria2://3d7634af8cb2c6cb4bac1c0efad8b43d@152.67.200.82:50160?insecure=1&sni=152-67-200-82.liao.kdns.fr#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
+hysteria2://3d7634af8cb2c6cb4bac1c0efad8b43d@152.67.200.82:50160?insecure=1&sni=css.rbxcdn.com#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
+hysteria2://3d7634af8cb2c6cb4bac1c0efad8b43d@152.67.200.82:50160?insecure=1&sni=google.com#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
+hysteria2://3d7634af8cb2c6cb4bac1c0efad8b43d@152.67.200.82:50160?insecure=1&sni=www.bing.com#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
+hysteria2://3d7634af8cb2c6cb4bac1c0efad8b43d@152.67.200.82:50160?insecure=1&sni=speedtest.tinkoff.ru#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
+hysteria2://3d7634af8cb2c6cb4bac1c0efad8b43d@152.67.200.82:50160?insecure=1&sni=t.me#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
+hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
+hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1&sni=132.226.226.189%2Ckr#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
+hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1&sni=www.bing.com#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
+hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1&sni=www.bing.com%2Ckr#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
+hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1&sni=132.226.226.189#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
+hysteria2://maintell@152.70.237.123:2053?insecure=1#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
+hysteria2://maintell@152.70.237.123:2053?insecure=1&sni=152.70.237.123#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
+hysteria2://maintell@152.70.237.123:2053?insecure=1&sni=152.70.237.123%2Ckr#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
+hysteria2://maintell@152.70.237.123:2053?insecure=1&sni=bing.comsocks5%3A%2F%2F152.70.237.238%3A3128#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
+hysteria2://maintell@152.70.237.123:2053?insecure=1&sni=bing.com#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
+hysteria2://maintell@152.70.237.123:2053?sni=off&insecure=1#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
+vmess://eyJhZGQiOiIxNDYuNTYuMTEyLjExMCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJlN2MzMDJmMy05MGQ2LTQyZGQtOWQ3ZC05NGEzNjgzYTM3MDciLCJuYW1lIjoi8J+HsPCfh7cgS1IgMiIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6Ijg4ODgiLCJwcyI6ImhhbWVkdnBuczo68J+HsPCfh7ciLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
 vmess://eyJhZGQiOiIxMjkuMTU0LjYxLjE5NiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJhOTE1YjFkNi1jZjI4LTRkYzgtZTRiNC1lMDljNDhjMzdlYzAiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjgwMCIsInBzIjoiaGFtZWR2cG5zOjrwn4ew8J+HtyIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiIiwidiI6IjIiLCJ2Y24iOiIifQ
