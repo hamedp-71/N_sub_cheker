@@ -4,4 +4,5 @@
 
 vmess://eyJ2IjoiMiIsInBzIjoiaGFtZWR2cG5zOjrwn4e18J+HsSIsImFkZCI6IjMxLjc3Ljc1Ljc4LnNzbGlwLmlvIiwicG9ydCI6IjIwOTYiLCJpZCI6IjU1ZWIzNGQ4LTVkMWEtNDQxNy05ZWY4LTkzZDdhZmRiZjcyMSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJwYXRoIjoiL3dzIiwidGxzIjoidGxzIiwic25pIjoiMzEuNzcuNzUuNzguc3NsaXAuaW8iLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJhbHBuIjoiIiwiZnAiOiIifQ
 vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?mode=gun&security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#hamedvpns%3A%3A%F0%9F%87%B5%F0%9F%87%B1
+vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#hamedvpns%3A%3A%F0%9F%87%B5%F0%9F%87%B1
 vless://aa3a0bcb-41e9-42cf-b083-b1fce7fc950f@144.31.171.1:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#hamedvpns%3A%3A%F0%9F%87%B5%F0%9F%87%B1
