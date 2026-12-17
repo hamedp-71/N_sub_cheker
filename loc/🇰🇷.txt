@@ -5,8 +5,8 @@
 hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
 hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1&sni=132.226.226.189#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
 hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1&sni=132.226.226.189%2Ckr#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
-hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1&sni=132.226.226.189%2Ckr%2Ckr#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
-hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1&sni=www.bing.com%2Ckr#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
 hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1&sni=www.bing.com#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
+hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1&sni=www.bing.com%2Ckr#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
+hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1&sni=132.226.226.189%2Ckr%2Ckr#hamedvpns%3A%3A%F0%9F%87%B0%F0%9F%87%B7
 vmess://eyJ2IjoiMiIsInBzIjoiaGFtZWR2cG5zOjrwn4ew8J+HtyIsImFkZCI6IjE0MS4xNjQuMzQuMTA1IiwicG9ydCI6IjEyNzAiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiJ4bWZobHB5LmNvbSIsImhvc3QiOiIiLCJwYXRoIjoiIiwiYWxwbiI6IiIsImZwIjoiIn0
 vmess://eyJhZGQiOiIxNjEuMTE4LjEzNi42MiIsImFpZCI6IjAiLCJob3N0IjoiIiwiaWQiOiI2ODQzZmVlNC1mYjYzLTRlOTAtYmRhOS0wMzllNjhhYTBjNDMiLCJuZXQiOiJ3cyIsInBhdGgiOiIvIiwicG9ydCI6IjIzNjIwIiwicHMiOiJoYW1lZHZwbnM6OvCfh7Dwn4e3IiwidGxzIjoiIiwidHlwZSI6ImF1dG8iLCJzZWN1cml0eSI6ImF1dG8iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiIiLCJ2IjoiMiIsInNjeSI6ImF1dG8iLCJhbHBuIjoiIiwiZnAiOiIifQ
