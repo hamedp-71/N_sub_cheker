@@ -2,6 +2,6 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1887212999
 
+hysteria2://28213b50-7ed5-11ee-add6-f23c91369f2d@f7f4da49-tmm5c0-tqgocx-1plv4.hk3.hyhuawei.com:443?insecure=1&sni=f7f4da49-tmm5c0-tqgocx-1plv4.hk3.hyhuawei.com#hamedvpns%3A%3A%F0%9F%87%AD%F0%9F%87%B0
 hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@48.103.175.134:25002?sni=dad711b3142c029c8dafed1a.excloud.fun&alpn=h3#hamedvpns%3A%3A%F0%9F%87%A8%F0%9F%87%BF
-hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@dad711b3142c029c8dafed1a.excloud.fun:25002?insecure=1&sni=dad711b3142c029c8dafed1a.excloud.fun#hamedvpns%3A%3A%F0%9F%87%A8%F0%9F%87%BF
-hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@dad711b3142c029c8dafed1a.excloud.fun:25002?sni=dad711b3142c029c8dafed1a.excloud.fun&fp=chrome&alpn=h3#hamedvpns%3A%3A%F0%9F%87%A8%F0%9F%87%BF
+hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@dad711b3142c029c8dafed1a.excloud.fun:25002?insecure=1&alpn=h3&sni=dad711b3142c029c8dafed1a.excloud.fun#hamedvpns%3A%3A%F0%9F%87%A8%F0%9F%87%BF
