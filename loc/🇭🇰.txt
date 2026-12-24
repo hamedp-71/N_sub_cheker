@@ -2,4 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1887212999
 
+vless://1c34f8b9-7be0-49ed-a14d-c68ead03fd31@139.28.168.43:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=hk.shtora-vpn.com&fp=firefox&security=reality&pbk=bgbnnD7uVu7TZgCrvoHk_L0V9JWIlZ8t2NcveJU_ozQ&sid=082acc9011422b06#hamedvpns%3A%3A%F0%9F%87%AD%F0%9F%87%B0
 vmess://eyJhZGQiOiIxNTYuMjQ1LjIzMi4yMzkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IjE1Ni4yNDUuMjMyLjIzOSIsImlkIjoiYjE1ZTQ4MWQtMTdlNC00MWE4LTg0YzItMjNkNGYwNTE0ZDlhIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiLyIsInBjcyI6IiIsInBvcnQiOiIzNTA0MyIsInBzIjoiaGFtZWR2cG5zOjrwn4et8J+HsCIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6IiIsInYiOiIyIiwidmNuIjoiIn0
