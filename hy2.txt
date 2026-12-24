@@ -1,0 +1,9 @@
+//profile-title: base64:2YfZhduM2LTZhyDZgdi52KfZhCDwn5iO8J+YjvCfmI4gaGFtZWRwNzE=
+//profile-update-interval: 1
+//subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1887212999
+
+hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@daa92e0e9a3f276b529e6a07.excloud.fun:25005/?sni=daa92e0e9a3f276b529e6a07.excloud.fun#hamedvpns%3A%3A%F0%9F%87%B5%F0%9F%87%B1
+hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@daa92e0e9a3f276b529e6a07.excloud.fun:25005?sni=daa92e0e9a3f276b529e6a07.excloud.fun&fp=chrome&alpn=h3#hamedvpns%3A%3A%F0%9F%87%B5%F0%9F%87%B1
+hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@dad711b3142c029c8dafed1a.excloud.fun:25002?insecure=1&sni=dad711b3142c029c8dafed1a.excloud.fun#hamedvpns%3A%3A%F0%9F%87%B5%F0%9F%87%B1
+hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@dad711b3142c029c8dafed1a.excloud.fun:25002?insecure=1&alpn=h3&sni=dad711b3142c029c8dafed1a.excloud.fun#hamedvpns%3A%3A%F0%9F%87%B5%F0%9F%87%B1
+hysteria2://78a6a052-b09d-4004-b6f0-0afcf6dba8cd@cli3495.de2-vk6.wcloud.su:443?sni=cli3495.de2-vk6.wcloud.su&fm=%7B#hamedvpns%3A%3A%F0%9F%87%A9%F0%9F%87%AA

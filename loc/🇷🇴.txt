@@ -1,0 +1,5 @@
+//profile-title: base64:2YfZhduM2LTZhyDZgdi52KfZhCDwn5iO8J+YjvCfmI4gaGFtZWRwNzE=
+//profile-update-interval: 1
+//subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1887212999
+
+vless://cb89fb81-3038-407d-b0f1-8ec3840dc489@212.193.0.192:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=web.mskmarketing.bond&fp=safari&security=reality&pbk=13nLTYkdBEFR-A4CfK2beOx-5LKEsXh1QHPq8Kt52BQ&sid=7271129440ade8fa#hamedvpns%3A%3A%F0%9F%87%B7%F0%9F%87%B4

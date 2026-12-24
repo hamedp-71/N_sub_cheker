@@ -2,4 +2,7 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1887212999
 
+trojan://mI7wiFfe88IJluAcsjrTeA@6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir:4075?type=tcp&security=tls&sni=e2295065d9dfa0c4.valfena.ir#hamedvpns%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+trojan://mI7wiFfe88IJluAcsjrTeA@77.90.11.152:4075?security=tls&sni=e2295065d9dfa0c4.valfena.ir#hamedvpns%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+vless://cb89fb81-3038-407d-b0f1-8ec3840dc489@45.144.52.86:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=web.moscowvibe.fyi&fp=firefox&security=reality&pbk=13nLTYkdBEFR-A4CfK2beOx-5LKEsXh1QHPq8Kt52BQ&sid=7271129440ade8fa#hamedvpns%3A%3A%F0%9F%87%AB%F0%9F%87%AE
 vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#hamedvpns%3A%3A%F0%9F%87%AB%F0%9F%87%AE
