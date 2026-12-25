@@ -1,6 +1,0 @@
-//profile-title: base64:2YfZhduM2LTZhyDZgdi52KfZhCDwn5iO8J+YjvCfmI4gaGFtZWRwNzE=
-//profile-update-interval: 1
-//subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1887212999
-
-vless://de84ebc1-b565-4036-8bdd-5e6e3612a516@191.217.244.98:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=m.lyard.ru&fp=firefox&security=reality&pbk=x56un-2RMDIwXT8_D2qiMCyV-IZ7s-nFAf7sinOL2ko&sid=49ba45948553221f#hamedvpns%3A%3A%F0%9F%87%B5%F0%9F%87%B1
-vless://2fd63417-41cd-49a4-837f-19b897ac218f@82.41.162.212:443/?type=tcp&encryption=none&flow=&sni=1907f0t.pl14.hopnode.icu&fp=firefox&security=reality&pbk=N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc&sid=a617e095283c19d1#hamedvpns%3A%3A%F0%9F%87%B5%F0%9F%87%B1
