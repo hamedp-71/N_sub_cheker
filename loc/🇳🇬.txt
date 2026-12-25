@@ -1,5 +1,0 @@
-//profile-title: base64:2YfZhduM2LTZhyDZgdi52KfZhCDwn5iO8J+YjvCfmI4gaGFtZWRwNzE=
-//profile-update-interval: 1
-//subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1887212999
-
-vless://d6b80449-6d23-40cf-9308-77613f9c765a@109.66.98.243:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=59200et.es2.marrowby.pics&fp=firefox&security=reality&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3#hamedvpns%3A%3A%F0%9F%87%B3%F0%9F%87%AC
