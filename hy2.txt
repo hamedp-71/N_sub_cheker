@@ -1,0 +1,10 @@
+//profile-title: base64:2YfZhduM2LTZhyDZgdi52KfZhCDwn5iO8J+YjvCfmI4gaGFtZWRwNzE=
+//profile-update-interval: 1
+//subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1887212999
+
+hysteria2://5ce9b619-d6bb-4681-88cf-7df615bf0c1e@157.180.7.55:25285?insecure=1&sni=www.bing.com#hamedvpns%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+hysteria2://5d0499e9-bf19-4da4-ade2-05065f920421@50.7.177.156:443?sni=media.syn2.site&fp=firefox#hamedvpns%3A%3A%F0%9F%87%B3%F0%9F%87%B1
+hysteria2://3b798d23-09bc-4f07-8029-9aa7aca6adf7@45.88.176.116:40448?sni=nl.originpull.com#hamedvpns%3A%3A%F0%9F%87%AF%F0%9F%87%B5
+hysteria2://5d0499e9-bf19-4da4-ade2-05065f920421@50.7.177.156:443?sni=media.syn2.site&fp=firefox&alpn=h3#hamedvpns%3A%3A%F0%9F%87%B3%F0%9F%87%B1
+hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@zaobasg.890718.xyz:16435/?sni=maps.google.com&insecure=1#hamedvpns%3A%3A%F0%9F%87%B8%F0%9F%87%AC
+hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@168.138.161.153:16435/?sni=maps.google.com&insecure=1#hamedvpns%3A%3A%F0%9F%87%B8%F0%9F%87%AC

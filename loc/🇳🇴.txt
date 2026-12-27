@@ -1,0 +1,6 @@
+//profile-title: base64:2YfZhduM2LTZhyDZgdi52KfZhCDwn5iO8J+YjvCfmI4gaGFtZWRwNzE=
+//profile-update-interval: 1
+//subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1887212999
+
+trojan://f426d3c9-fb43-43c0-868b-898dfa451a74@194.5.98.83:8443?security=tls&sni=likejennie.pages.dev&fp=chrome&type=ws#hamedvpns%3A%3A%F0%9F%87%B3%F0%9F%87%B4
+trojan://f426d3c9-fb43-43c0-868b-898dfa451a74@194.5.98.83:8443?security=tls&sni=likejennie.pages.dev&fp=firefox&type=ws&host=likejennie.pages.dev&path=%2F#hamedvpns%3A%3A%F0%9F%87%B3%F0%9F%87%B4

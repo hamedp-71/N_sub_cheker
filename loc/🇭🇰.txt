@@ -2,4 +2,7 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1887212999
 
+trojan://c08498df-c401-4371-b517-159ccd497137@104.25.72.124:2053?path=%2Fstream%2FDEVCOP%2F159ccd497137%2Floc-0%3Fed%3D2048&security=tls&insecure=0&host=vota-hp92.kabe-j644wz.workers.dev&fp=random&type=ws&allowInsecure=0&sni=vota-hp92.kabe-j644wz.workers.dev#hamedvpns%3A%3A%F0%9F%87%AD%F0%9F%87%B0
+trojan://c08498df-c401-4371-b517-159ccd497137@172.67.128.53:2087?path=/stream/DEVCOP/159ccd497137/loc-0?ed=2048&security=tls&insecure=0&host=vota-hp92.kabe-j644wz.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=vota-hp92.kabe-j644wz.workers.dev#hamedvpns%3A%3A%F0%9F%87%AD%F0%9F%87%B0
+trojan://c08498df-c401-4371-b517-159ccd497137@172.67.128.53:2087?path=%2Fstream%2FDEVCOP%2F159ccd497137%2Floc-0%3Fed%3D2048&security=tls&insecure=0&host=vota-hp92.kabe-j644wz.workers.dev&fp=random&type=ws&allowInsecure=0&sni=vota-hp92.kabe-j644wz.workers.dev#hamedvpns%3A%3A%F0%9F%87%AD%F0%9F%87%B0
 vmess://eyJhZGQiOiIxNTYuMjQ1LjIzMi4yMzkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IjE1Ni4yNDUuMjMyLjIzOSIsImlkIjoiYjE1ZTQ4MWQtMTdlNC00MWE4LTg0YzItMjNkNGYwNTE0ZDlhIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiLyIsInBjcyI6IiIsInBvcnQiOiIzNTA0MyIsInBzIjoiaGFtZWR2cG5zOjrwn4et8J+HsCIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6IiIsInYiOiIyIiwidmNuIjoiIn0
