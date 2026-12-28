@@ -2,4 +2,6 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1887212999
 
-hysteria2://oGV1YVfn2ukvQw9C@82.24.154.22:26516/?insecure=1&hop_interval=10&sni=f3b21at.de23.hopnode.icu#hamedvpns%3A%3A%F0%9F%87%A9%F0%9F%87%AA
+hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@168.138.161.153:16435/?sni=maps.google.com&insecure=1#hamedvpns%3A%3A%F0%9F%87%B8%F0%9F%87%AC
+hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@zaobasg.890718.xyz:16435/?sni=maps.google.com&insecure=1#hamedvpns%3A%3A%F0%9F%87%B8%F0%9F%87%AC
+hysteria2://f25f19f29ce3fb53a35bf1b35b452a43@129.159.156.109:50160/?sni=maps.google.com&insecure=1#hamedvpns%3A%3A%F0%9F%87%AE%F0%9F%87%B1
