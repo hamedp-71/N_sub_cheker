@@ -2,4 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1887212999
 
+vmess://eyJ2IjoiMiIsInBzIjoiaGFtZWR2cG5zOjrwn4e58J+HvCIsImFkZCI6IjM1LjIwNi4yMDYuNiIsInBvcnQiOiIyMDk1IiwiaWQiOiJlODRlNmY1Mi1lODVlLTRmY2EtOWI2MS00NTJkMzAxZTUxMTMiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJob3N0Ijoid3d3LmJpbmcuY29tIiwicGF0aCI6Ii9lODRlNmY1Mi1lODVlLTRmY2EtOWI2MS00NTJkMzAxZTUxMTMtdm0iLCJ0bHMiOiIiLCJzbmkiOiIiLCJhbHBuIjoiIiwiZnAiOiIifQ
 trojan://V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk@iikk.j7qe.47mb.a.rros.cc:9444?security=tls&sni=iikk.j7qe.47mb.a.rros.cc&insecure=1&allowInsecure=1&fp=chrome&type=tcp#hamedvpns%3A%3A%F0%9F%87%B9%F0%9F%87%BC
