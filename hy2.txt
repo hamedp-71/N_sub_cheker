@@ -1,0 +1,5 @@
+//profile-title: base64:2YfZhduM2LTZhyDZgdi52KfZhCDwn5iO8J+YjvCfmI4gaGFtZWRwNzE=
+//profile-update-interval: 1
+//subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1887212999
+
+hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@zaobasg.890718.xyz:16435/?sni=maps.google.com&insecure=1#hamedvpns%3A%3A%E2%9D%93
