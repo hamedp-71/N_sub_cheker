@@ -2,6 +2,4 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1887212999
 
-hysteria2://40fb1315-191a-11ed-b0ca-f23c91cfbbc9@83f84903-tmkao0-tqsp0c-1imi4.hk3.hyhuawei.com:443?insecure=1&sni=83f84903-tmkao0-tqsp0c-1imi4.hk3.hyhuawei.com#hamedvpns%3A%3A%F0%9F%87%AD%F0%9F%87%B0
-hysteria2://40fb1315-191a-11ed-b0ca-f23c91cfbbc9@f675b7ac-tmeqo0-0-1imi4.hk3.hyhuawei.com:443?insecure=1&sni=f675b7ac-tmeqo0-0-1imi4.hk3.hyhuawei.com#hamedvpns%3A%3A%F0%9F%87%AD%F0%9F%87%B0
 vmess://eyJhZGQiOiIxNTYuMjQ1LjIzMi4yMzkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IjE1Ni4yNDUuMjMyLjIzOSIsImlkIjoiYjE1ZTQ4MWQtMTdlNC00MWE4LTg0YzItMjNkNGYwNTE0ZDlhIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiLyIsInBjcyI6IiIsInBvcnQiOiIzNTA0MyIsInBzIjoiaGFtZWR2cG5zOjrwn4et8J+HsCIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6IiIsInYiOiIyIiwidmNuIjoiIn0
