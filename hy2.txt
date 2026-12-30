@@ -3,5 +3,3 @@
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1887212999
 
 hysteria2://ytH68qMBjuAqCoht@82.41.188.213:26023?security=tls&sni=us17.h1cloud.asia&allowInsecure=true&pcs=bc0dd20c2f57c91ecb88d0ec4dfe0408eea7e8e54450a6a9ee82cd6e4cab48d7#hamedvpns%3A%3A%F0%9F%87%BA%F0%9F%87%B8
-hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@168.138.161.153:16435/?sni=maps.google.com&insecure=1#hamedvpns%3A%3A%F0%9F%87%B8%F0%9F%87%AC
-hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@zaobasg.890718.xyz:16435/?sni=maps.google.com&insecure=1#hamedvpns%3A%3A%F0%9F%87%B8%F0%9F%87%AC
