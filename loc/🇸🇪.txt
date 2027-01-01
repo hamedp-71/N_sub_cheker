@@ -2,5 +2,4 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1887212999
 
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.247.88.34:52014/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=random&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#hamedvpns%3A%3A%F0%9F%87%B8%F0%9F%87%AA
-vless://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@82.41.162.192:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=ad3b88t.se5.h1clayd.shop&fp=firefox&security=reality&pbk=9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM&sid=72970fffa25bc747&packetEncoding=xudp#hamedvpns%3A%3A%F0%9F%87%B8%F0%9F%87%AA
+vless://f4826dca-0f6a-4441-9a04-ec25b016eab5@144.31.235.60:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=qq&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=sw3.abyssguard.online#hamedvpns%3A%3A%F0%9F%87%B8%F0%9F%87%AA
