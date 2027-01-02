@@ -3,4 +3,3 @@
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1887212999
 
 vless://ea536de8-b654-44f4-b5f4-64f21d4c74a4@217.12.210.29:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&security=reality&pbk=J9jGr8C3jYAzAhv1gdV_W5TVwgSKvIJxJYhzNqG4c0I&sid=7c6ddbd9d5a814ad#hamedvpns%3A%3A%F0%9F%87%BA%F0%9F%87%A6
-ss://YWVzLTI1Ni1nY206YzM0YzIxYjYtZTliNC0zNzgwLThmMzAtMmM4MzA4ODc3YjQx@112.49.58.0:20070#hamedvpns%3A%3A%F0%9F%87%BA%F0%9F%87%A6
