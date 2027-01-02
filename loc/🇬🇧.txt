@@ -3,7 +3,9 @@
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1887212999
 
 hysteria2://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@fi21.h1cloud.net:25268/?sni=5da348t.fi21.h1clayd.shop&insecure=1&pinSHA256=ed781091890c296920f32143ece9398fdd6388d353fc1db469bd1ad0f5a5446b#hamedvpns%3A%3A%F0%9F%87%AC%F0%9F%87%A7
+hysteria2://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@fi21.h1cloud.net:25268?security=tls&sni=5da348t.fi21.h1clayd.shop&allowInsecure=true&pcs=ed781091890c296920f32143ece9398fdd6388d353fc1db469bd1ad0f5a5446b#hamedvpns%3A%3A%F0%9F%87%AC%F0%9F%87%A7
 vless://3c82bbe9-ad4c-4c13-a0d7-da693881b02f@194.164.31.175:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=apple.com&fp=chrome&security=reality&pbk=Vihf0PrVFBwFQKhh5j25gjHFrU9OPjJAuvVcxPSmZ3E&sid=a8f46df4#hamedvpns%3A%3A%F0%9F%87%AC%F0%9F%87%A7
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@leviko-gb5946.shopingggg.ir:52014/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=random&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#hamedvpns%3A%3A%F0%9F%87%AC%F0%9F%87%A7
 vless://bc058e69-0444-4c7b-98da-bd67f0b143da@130.12.242.106:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=deepl.com&fp=random&security=reality&pbk=vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8&sid=15affa0af66dfc79&packetEncoding=xudp#hamedvpns%3A%3A%F0%9F%87%AC%F0%9F%87%A7
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.99.190.118:52014/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=random&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&packetEncoding=xudp#hamedvpns%3A%3A%F0%9F%87%AC%F0%9F%87%A7
+vless://9e20b04d-5a81-4e16-b421-01e502f0aac6@57.129.132.223:80?encryption=none&type=ws&host=google.com&path=%2Fvless%2F&security=none#hamedvpns%3A%3A%F0%9F%87%AC%F0%9F%87%A7
